@@ -30,10 +30,12 @@ To assist other contributors, metaphor sticks to a fixed max length of 88 chars.
 ## Naming convention
 ### Table names
 * All table names to be singular
+* No spaces in table names
 * All table names to be lower case with underscores (e.g. `table` or `table_name`)
 
 ### Column names
 * All column names to be singular
+* No spaces in column names
 * All column names to be lower case with underscores (e.g. `column` or `column_name`)
 * Do not prepend the column name with the table name
 
