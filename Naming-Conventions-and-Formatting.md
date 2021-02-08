@@ -44,4 +44,4 @@ To assist other contributors, metaphor sticks to a fixed max length of 88 chars.
 ### Constraints
 * All contraints to be named
 * Primary keys to be named: `pk_<table>`
-* Foreign keys to be named: `fk_<table>'
+* Foreign keys to be named: `fk_<table>'`
